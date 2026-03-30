@@ -1,0 +1,24 @@
+# Secrets — never push
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+
+# Executables
+ngrok.exe
+
+# Test PDFs
+*.pdf
