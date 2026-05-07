@@ -1,7 +1,6 @@
 # Compliance Bot 🤖
 
 > AI-powered WhatsApp assistant for Indian labour law and HR compliance.
-> Built from scratch in 3 days as a working prototype.
 
 ---
 
@@ -184,13 +183,4 @@ TWILIO_WHATSAPP_NUMBER=+1XXXXXXXXXX
 - [ ] Admin panel for client onboarding
 
 ---
-
-## Documentation
-
-- Day 1 Build Summary
-- Day 2-3 Build Summary  
-- Demo Script
-
----
-
 *Built with Python, Flask, Groq AI, Twilio, and MySQL*
